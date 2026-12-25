@@ -4,6 +4,13 @@
 
 > Catatan penting: hasil model adalah **bantuan awal**, bukan diagnosis pasti. Untuk keputusan lapangan, tetap lakukan verifikasi dengan penyuluh/ahli pertanian.
 
+## Dataset Pelatihan Model
+
+- **Nama dataset:** Klasifikasi Penyakit Padi v2 (Roboflow Universe)
+- **Sumber/link:** https://universe.roboflow.com/deteksi-penyakit-daun-padi/klasifikasi-penyakit-padi-v2-lusxn
+- **Lisensi:** CC BY 4.0 (Creative Commons Attribution 4.0). Penggunaan dataset wajib memberikan atribusi kepada pemilik/sumber dataset sesuai ketentuan lisensi.
+- **Penjelasan:** Dataset ini berisi citra/gambar daun padi untuk tugas klasifikasi kondisi/penyakit daun padi. Dataset ini digunakan sebagai sumber data pelatihan model machine learning PadiCare (ResNet50, 10 kelas) yang kemudian diekspor ke format ExecuTorch (`.pte`) untuk inferensi on-device di aplikasi.
+
 ## Ringkasan
 
 | Item | Nilai |
