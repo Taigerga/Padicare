@@ -4,6 +4,12 @@
 
 > Catatan penting: hasil model adalah **bantuan awal**, bukan diagnosis pasti. Untuk keputusan lapangan, tetap lakukan verifikasi dengan penyuluh/ahli pertanian.
 
+## Download APK (Android)
+
+- **Link download:** https://drive.google.com/drive/folders/1eKz3qNCEkrVu3x7ty7EDLCBkqRui4_5r?usp=sharing
+- **Penjelasan:** Link di atas berisi file APK PadiCare yang bisa diunduh langsung untuk dicoba di HP Android tanpa perlu build dari source code. APK ini adalah build **debug** (untuk pengujian), jadi tetap bisa di-install secara manual di perangkat Android, tetapi belum ditandatangani sebagai rilis produksi/Play Store.
+- **Cara install singkat:** unduh file `.apk` dari Google Drive, buka di HP Android, lalu izinkan instalasi dari sumber tidak dikenal (jika diminta). Setelah terpasang, aplikasi bisa dipakai untuk fitur offline (scan/katalog/riwayat).
+
 ## Dataset Pelatihan Model
 
 - **Nama dataset:** Klasifikasi Penyakit Padi v2 (Roboflow Universe)
