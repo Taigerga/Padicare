@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "model": "resnet50_padi",
+  "negative_class_id": "bukan_daun",
+  "negative_class_index": 9,
+  "classes": [
+    {
+      "index": 0,
+      "id": "bacterial_leaf_blight",
+      "model_label": "Bacterial Leaf Blight",
+      "name_en": "Bacterial Leaf Blight",
+      "name_id": "Hawar Daun Bakteri",
+      "category": "penyakit"
+    },
+    {
+      "index": 1,
+      "id": "blast",
+      "model_label": "Blast",
+      "name_en": "Blast",
+      "name_id": "Blas",
+      "category": "penyakit"
+    },
+    {
+      "index": 2,
+      "id": "brown_spot",
+      "model_label": "Brown Spot",
+      "name_en": "Brown Spot",
+      "name_id": "Bercak Cokelat",
+      "category": "penyakit"
+    },
+    {
+      "index": 3,
+      "id": "harvest_stage",
+      "model_label": "Harvest Stage",
+      "name_en": "Harvest Stage",
+      "name_id": "Fase Panen",
+      "category": "fase_pertumbuhan"
+    },
+    {
+      "index": 4,
+      "id": "healthy",
+      "model_label": "Healthy",
+      "name_en": "Healthy",
+      "name_id": "Sehat",
+      "category": "normal"
+    },
+    {
+      "index": 5,
+      "id": "hispa_paddy",
+      "model_label": "Hispa Paddy",
+      "name_en": "Hispa Paddy",
+      "name_id": "Hispa Padi",
+      "category": "hama"
+    },
+    {
+      "index": 6,
+      "id": "neck_blast",
+      "model_label": "Neck Blast",
+      "name_en": "Neck Blast",
+      "name_id": "Blas Leher",
+      "category": "penyakit"
+    },
+    {
+      "index": 7,
+      "id": "sheath_blight",
+      "model_label": "Sheath Blight",
+      "name_en": "Sheath Blight",
+      "name_id": "Busuk Pelepah Daun",
+      "category": "penyakit"
+    },
+    {
+      "index": 8,
+      "id": "tungro",
+      "model_label": "Tungro",
+      "name_en": "Tungro",
+      "name_id": "Tungro",
+      "category": "penyakit"
+    },
+    {
+      "index": 9,
+      "id": "bukan_daun",
+      "model_label": "bukan_daun",
+      "name_en": "Non-Paddy Leaf",
+      "name_id": "Bukan Daun Padi",
+      "category": "bukan_daun"
+    }
+  ]
+}

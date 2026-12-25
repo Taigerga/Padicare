@@ -1,0 +1,52 @@
+{
+  "file": "E:\\Padi\\KodinganPadi\\ml\\checkpoints\\best_model.pt",
+  "size_bytes": 94433361,
+  "sha256": "903e41c8c1613ff78fb955ea0f2f46522affa2960b9901222230656d5543c033",
+  "format": "torch.save zip checkpoint dict",
+  "keys": [
+    "state_dict",
+    "val_loss",
+    "kelas",
+    "tahap"
+  ],
+  "tahap": "ft1",
+  "val_loss": 0.07463135540381419,
+  "kelas": [
+    "Bacterial Leaf Blight",
+    "Blast",
+    "Brown Spot",
+    "Harvest Stage",
+    "Healthy",
+    "Hispa Paddy",
+    "Neck Blast",
+    "Sheath Blight",
+    "Tungro",
+    "bukan_daun"
+  ],
+  "num_classes": 10,
+  "num_tensors": 320,
+  "total_params": 23581695,
+  "fc_weight_shape": [
+    10,
+    2048
+  ],
+  "fc_bias_shape": [
+    10
+  ],
+  "conv1_shape": [
+    64,
+    3,
+    7,
+    7
+  ],
+  "dtypes": [
+    "torch.float32",
+    "torch.int64"
+  ],
+  "devices": [
+    "cpu"
+  ],
+  "torch_version": "2.15.0+cpu",
+  "generated_at": "2026-12-24T14:32:51.507430+00:00",
+  "status": "OK"
+}

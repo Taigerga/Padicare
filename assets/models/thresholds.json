@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "temperature": 1.7600121995210045,
+  "confidence_threshold": 0.795,
+  "energy_threshold": -2.7554872035980225,
+  "negative_class_id": "bukan_daun",
+  "negative_class_index": 9,
+  "top_k": 3,
+  "decision_priority": [
+    {
+      "status": "BUKAN_DAUN",
+      "condition": "argmax(p) == 9"
+    },
+    {
+      "status": "TIDAK_YAKIN",
+      "condition": "max(p) < confidence_threshold"
+    },
+    {
+      "status": "OBJEK_ASING",
+      "condition": "energy(logits) > energy_threshold"
+    },
+    {
+      "status": "DITERIMA",
+      "condition": "otherwise"
+    }
+  ],
+  "notes": "confidence adalah skor prediksi model, bukan persentase kepastian diagnosis"
+}

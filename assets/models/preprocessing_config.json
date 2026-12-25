@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "input_size": [
+    224,
+    224
+  ],
+  "resize": "direct_square_stretch",
+  "interpolation_reference": "torchvision.transforms.Resize((224,224), antialias=True)",
+  "color_mode": "RGB",
+  "exif_transpose": true,
+  "scale": "divide_by_255",
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "layout": "NCHW",
+  "dtype": "float32",
+  "input_shape": [
+    1,
+    3,
+    224,
+    224
+  ]
+}

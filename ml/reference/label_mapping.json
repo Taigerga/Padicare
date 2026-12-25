@@ -1,0 +1,38 @@
+{
+  "kelas": [
+    "Bacterial Leaf Blight",
+    "Blast",
+    "Brown Spot",
+    "Harvest Stage",
+    "Healthy",
+    "Hispa Paddy",
+    "Neck Blast",
+    "Sheath Blight",
+    "Tungro",
+    "bukan_daun"
+  ],
+  "class_to_idx": {
+    "Bacterial Leaf Blight": 0,
+    "Blast": 1,
+    "Brown Spot": 2,
+    "Harvest Stage": 3,
+    "Healthy": 4,
+    "Hispa Paddy": 5,
+    "Neck Blast": 6,
+    "Sheath Blight": 7,
+    "Tungro": 8,
+    "bukan_daun": 9
+  },
+  "nama_indonesia": {
+    "Bacterial Leaf Blight": "Hawar Daun Bakteri",
+    "Blast": "Blas",
+    "Brown Spot": "Bercak Cokelat",
+    "Harvest Stage": "Fase Panen",
+    "Healthy": "Sehat",
+    "Hispa Paddy": "Hispa Padi",
+    "Neck Blast": "Blas Leher",
+    "Sheath Blight": "Busuk Pelepah Daun",
+    "Tungro": "Tungro",
+    "bukan_daun": "Bukan Daun Padi"
+  }
+}

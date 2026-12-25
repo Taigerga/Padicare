@@ -1,0 +1,14 @@
+{
+  "test": {
+    "accuracy": 0.9710591133004927,
+    "precision_macro": 0.9696527824079052,
+    "recall_macro": 0.9695229715456535,
+    "f1_macro": 0.9693521687535649
+  },
+  "penolakan": {
+    "padi_test_diterima_%": 93.1475903614458,
+    "akurasi_padi_yang_diterima_%": 99.19159256265158,
+    "bukan_daun_test_ditolak_%": 100.0,
+    "ood_ditolak_%": 100.0
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "arsitektur": "resnet50",
+  "bobot_awal": "IMAGENET1K_V2",
+  "img_size": 224,
+  "resize": "langsung ke persegi",
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "jumlah_kelas": 10,
+  "temperature": 1.7600121995210045,
+  "ambang_confidence": 0.795,
+  "ambang_energi": -2.7554872035980225,
+  "torch": "2.16.0+cu135"
+}

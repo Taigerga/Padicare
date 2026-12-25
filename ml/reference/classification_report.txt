@@ -1,0 +1,16 @@
+                       precision    recall  f1-score   support
+
+Bacterial Leaf Blight     0.9815    0.9851    0.9833       269
+                Blast     0.8942    0.9426    0.9178       296
+           Brown Spot     0.9833    0.9219    0.9516       320
+        Harvest Stage     1.0000    1.0000    1.0000       299
+              Healthy     0.9396    0.9091    0.9241       308
+          Hispa Paddy     0.9201    0.9540    0.9367       326
+           Neck Blast     1.0000    0.9826    0.9912       287
+        Sheath Blight     0.9966    1.0000    0.9983       290
+               Tungro     0.9812    1.0000    0.9905       261
+           bukan_daun     1.0000    1.0000    1.0000       592
+
+             accuracy                         0.9711      3248
+            macro avg     0.9697    0.9695    0.9694      3248
+         weighted avg     0.9716    0.9711    0.9711      3248

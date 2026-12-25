@@ -1,0 +1,53 @@
+{
+  "SEED": 42,
+  "RASIO_NEGATIF": 2.0,
+  "MIN_PEMENUHAN": 0.8,
+  "IZINKAN_KEKURANGAN": false,
+  "FOLDER_OOD": [
+    "Raspberry___healthy",
+    "Squash___Powdery_mildew",
+    "Blueberry___healthy"
+  ],
+  "OOD_PER_FOLDER": 100,
+  "SUMBER_NEGATIF_KET": "PlantVillage (tulis URL sumber Anda)",
+  "LISENSI_NEGATIF": "cek halaman sumber",
+  "PHASH_MAKS_JARAK": 4,
+  "COSINE_DUP": 0.985,
+  "IMG_SIZE": 224,
+  "BATCH_SIZE": 32,
+  "NUM_WORKERS": 6,
+  "PRETRAINED": true,
+  "TAHAP": {
+    "tl": {
+      "epochs": 10,
+      "lr_head": 0.001,
+      "lr_backbone": 0.0,
+      "buka": [],
+      "patience": 4
+    },
+    "ft1": {
+      "epochs": 12,
+      "lr_head": 0.0002,
+      "lr_backbone": 5e-05,
+      "buka": [
+        "layer4"
+      ],
+      "patience": 5
+    },
+    "ft2": {
+      "epochs": 10,
+      "lr_head": 5e-05,
+      "lr_backbone": 1e-05,
+      "buka": [
+        "layer3",
+        "layer4"
+      ],
+      "patience": 4
+    }
+  },
+  "MIN_DITERIMA_PADI": 0.95,
+  "KUANTIL_ENERGI": 0.98,
+  "DATASET": "E:\\Padi\\IPYNB\\KlasifikasiPenyakitPadi",
+  "KERJA": "E:\\Padi\\IPYNB\\hasil_padi_10kelas_v2",
+  "SUMBER_NEGATIF": "E:\\Padi\\IPYNB\\bukan_daun_padi"
+}
